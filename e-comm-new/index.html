@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopcircle — Online Shopping (HTML &amp; CSS)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../e-com/e-com.css" />
+  <link rel="stylesheet" href="../e-com/e-com.css" />
+</head>
+<body id="top">
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="nav-item nav-logo">
+      <div>shopcircle<span class="dot">.in</span></div>
+      <div class="smile"></div>
+    </a>
+
+    <div class="nav-item nav-location">
+      Deliver to
+      <strong>📍 India</strong>
+    </div>
+
+    <div class="nav-search">
+      <select aria-label="Category">
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home &amp; Kitchen</option>
+        <option>Books</option>
+      </select>
+      <input type="text" placeholder="Search ShopZone..." />
+      <button type="button" aria-label="Search">🔍</button>
+    </div>
+
+    <div class="nav-item nav-text">
+      Hello, sign in
+      <strong>Account &amp; Lists</strong>
+    </div>
+
+    <div class="nav-item nav-text">
+      Returns
+      <strong>&amp; Orders</strong>
+    </div>
+
+    <div class="nav-item nav-cart">
+      <div class="cart-icon">
+        🛒
+        <span class="cart-count">0</span>
+      </div>
+      <span>Cart</span>
+    </div>
+  </header>
+
+  <!-- Secondary Navigation Bar -->
+  <nav class="sub-navbar">
+    <a href="#">☰ All</a>
+    <a href="#deals">Today's Deals</a>
+    <a href="#">Customer Service</a>
+    <a href="#">Registry</a>
+    <a href="#">Gift Cards</a>
+    <a href="#">Sell</a>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Great Deals on Electronics &amp; Everyday Essentials</h1>
+    <p>Free delivery on eligible orders across India</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-container">
+    <div class="notice-bar">
+      <!-- You are viewing a static HTML & CSS demo storefront. -->
+      <a href="#deals">Jump to Today's Deals</a>
+    </div>
+
+    <!-- 4-Column Product Grid -->
+    <section class="product-grid">
+      <article class="card">
+        <div>
+          <h2>Wireless Headphones</h2>
+          <div class="card-img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS20mW0o5hCH9qGMeG2z6HZJDPCRuVXndHkwDlpQGGLzw&s=10" alt="Headphones" 
+            width="190px" image>
+          </div>
+          <div class="card-meta">
+            <div class="stars">★★★★☆ (1,240)</div>
+            <div class="price">₹2,499 <span>₹4,999</span></div>
+          </div>
+        </div>
+        <div>
+          <button class="btn-cart" type="button">Add to Cart</button>
+          <a href="#" class="card-link">Shop now</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Smart Watches</h2>
+          <div class="card-img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvfrRR8_S3QGGI00Nl8F4fuco-ZuyzXHFVCJTyHHj84w&s=10" alt="Smart Watch" width="150px" />
+          </div>
+          <div class="card-meta">
+            <div class="stars">★★★★★ (890)</div>
+            <div class="price">₹3,299 <span>₹5,999</span></div>
+          </div>
+        </div>
+        <div>
+          <button class="btn-cart" type="button">Add to Cart</button>
+          <a href="#" class="card-link">Shop now</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Laptops &amp; Workstations</h2>
+          <div class="card-img">
+            <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRVYj37imE2cVNYYxhuD3kQX6zrzPJfykjA2OExBqdwF0deGaG6XeHv68Z58iRl-l6B8K66JAfMzU_RaMeQEfp7c835I1TuM9VM7IiGdnWlwbGwjFIzR52rV29MMU3IM9Rt58AhkIA&usqp=CAc" alt="Laptop Workstation" width="200" />
+          </div>
+          <div class="card-meta">
+            <div class="stars">★★★★☆ (432)</div>
+            <div class="price">₹48,990 <span>₹62,000</span></div>
+          </div>
+        </div>
+        <div>
+          <button class="btn-cart" type="button">Add to Cart</button>
+          <a href="#" class="card-link">Shop now</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Home &amp; Kitchen</h2>
+          <div class="card-img">
+            <img src="https://havells.com/media/catalog/product/k/i/kitchen_harmony_combo.jpg?quality=100&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200" alt="Home and Kitchen"
+             width="210" />
+          </div>
+          <div class="card-meta">
+            <div class="stars">★★★★☆ (2,110)</div>
+            <div class="price">₹1,799 <span>₹3,200</span></div>
+          </div>
+        </div>
+        <div>
+          <button class="btn-cart" type="button">Add to Cart</button>
+          <a href="#" class="card-link">Shop now</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Today's Deals Strip -->
+    <section class="deals-section" id="deals">
+      <h2>Today's Deals</h2>
+      <div class="deals-row">
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTETLg9nuM9DwoPIFKCtfTSaKN7H5f2zOftYcXzhEQfCQ&s" alt="smart phone" width="100" />
+          </div>
+          <div>
+            <span class="deal-badge">25% off</span>
+            <span class="deal-label">Limited deal</span>
+          </div>
+          <div class="deal-title">5G Smartphones</div>
+        </div>
+
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShhfHtS9SMBjyYIXwlUTzmgmSeUoEzNnXajvM8im3ZIA&s=10" alt="Running Shoes" width="120" />
+          </div>
+          <div>
+            <span class="deal-badge">40% off</span>
+            <span class="deal-label">Deal of the Day</span>
+          </div>
+          <div class="deal-title">Running Shoes</div>
+        </div>
+
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3DVugzb80HmNiCk2Zy0vIzdm-nEtSgP8BIEvWRWlMXQ&s=10" alt="camera" width="100" />
+          </div>
+          <div>
+            <span class="deal-badge">18% off</span>
+            <span class="deal-label">Limited deal</span>
+          </div>
+          <div class="deal-title">Mirrorless Cameras</div>
+        </div>
+
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgIdxf-bwewpEHLvOM9P7xTo60uY6lrtwgj7AeXRju0A&s=10" alt="video game" width="140" />
+          </div>
+          <div>
+            <span class="deal-badge">30% off</span>
+            <span class="deal-label">Limited deal</span>
+          </div>
+          <div class="deal-title">Gaming Accessories</div>
+        </div>
+
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5TPBEBEmP_o4uVgBJtMvgwz0Es_VWCAZhGl1Admyb_Q&s=10" alt="bag" width="140" />
+          </div>
+          <div>
+            <span class="deal-badge">50% off</span>
+            <span class="deal-label">Flash deal</span>
+          </div>
+          <div class="deal-title">Travel Backpacks</div>
+        </div>
+
+        <div class="deal-item">
+          <div class="deal-thumb">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTptyRvEFxmEaogQnvHdTGBaZvpRpWSYBuOj5LYuTYxvg&s=10" alt="books" width="150" />
+          </div>
+          <div>
+            <span class="deal-badge">35% off</span>
+            <span class="deal-label">Limited deal</span>
+          </div>
+          <div class="deal-title">Bestselling Books</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <a href="#top" class="back-to-top">Back to top</a>
+
+    <div class="footer-links">
+      <div>
+        <h3>Get to Know Us</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press Releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect with Us</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Make Money with Us</h3>
+        <ul>
+          <li><a href="#">Sell on ShopZone</a></li>
+          <li><a href="#">Become an Affiliate</a></li>
+          <li><a href="#">Advertise Your Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Let Us Help You</h3>
+        <ul>
+          <li><a href="#">Your Account</a></li>
+          <li><a href="#">Returns Centre</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 Shopcircle Demo — Built with HTML &amp; CSS
+    </div>
+  </footer>
+
+</body>
+</html>
